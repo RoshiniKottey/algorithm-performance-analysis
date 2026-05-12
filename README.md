@@ -36,7 +36,7 @@ Requirements:
 
 _Installation:_
 
-git clone https://github.com/YourUsername/algorithm-performance-analysis.git
+git clone https://github.com/RoshiniKottey/algorithm-performance-analysis.git
 cd algorithm-performance-analysis
 
 python -m venv venv
